@@ -1,0 +1,810 @@
+{
+  "skills": [
+    {
+      "name": "Python",
+      "aliases": [
+        "py",
+        "python3"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "aliases": [
+        "js",
+        "es6"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "aliases": [
+        "ts"
+      ]
+    },
+    {
+      "name": "React",
+      "aliases": [
+        "reactjs",
+        "react.js"
+      ]
+    },
+    {
+      "name": "Next.js",
+      "aliases": [
+        "nextjs",
+        "next"
+      ]
+    },
+    {
+      "name": "Vue",
+      "aliases": [
+        "vuejs",
+        "vue.js"
+      ]
+    },
+    {
+      "name": "HTML/CSS",
+      "aliases": [
+        "html",
+        "css",
+        "html5",
+        "css3"
+      ]
+    },
+    {
+      "name": "Tailwind CSS",
+      "aliases": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Frontend Development",
+      "aliases": [
+        "frontend",
+        "front-end",
+        "front end",
+        "ui development"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "aliases": [
+        "node",
+        "nodejs"
+      ]
+    },
+    {
+      "name": "REST APIs",
+      "aliases": [
+        "rest",
+        "api design"
+      ]
+    },
+    {
+      "name": "GraphQL",
+      "aliases": [
+        "gql"
+      ]
+    },
+    {
+      "name": "Java",
+      "aliases": [
+        "jdk"
+      ]
+    },
+    {
+      "name": "Spring Boot",
+      "aliases": [
+        "spring"
+      ]
+    },
+    {
+      "name": "Kotlin",
+      "aliases": []
+    },
+    {
+      "name": "Go",
+      "aliases": [
+        "golang"
+      ]
+    },
+    {
+      "name": "Rust",
+      "aliases": []
+    },
+    {
+      "name": "C#",
+      "aliases": [
+        "csharp",
+        ".net"
+      ]
+    },
+    {
+      "name": "SQL",
+      "aliases": [
+        "postgres",
+        "postgresql",
+        "mysql"
+      ]
+    },
+    {
+      "name": "Data Modeling",
+      "aliases": [
+        "dimensional modeling"
+      ]
+    },
+    {
+      "name": "Data Warehousing",
+      "aliases": [
+        "dwh",
+        "snowflake",
+        "bigquery"
+      ]
+    },
+    {
+      "name": "ETL",
+      "aliases": [
+        "elt",
+        "data pipelines"
+      ]
+    },
+    {
+      "name": "Airflow",
+      "aliases": [
+        "apache airflow"
+      ]
+    },
+    {
+      "name": "Spark",
+      "aliases": [
+        "pyspark",
+        "apache spark"
+      ]
+    },
+    {
+      "name": "Kafka",
+      "aliases": [
+        "apache kafka"
+      ]
+    },
+    {
+      "name": "Data Engineering",
+      "aliases": [
+        "data engineer",
+        "data engineering"
+      ]
+    },
+    {
+      "name": "Pandas",
+      "aliases": [
+        "dataframes"
+      ]
+    },
+    {
+      "name": "Data Analysis",
+      "aliases": [
+        "analytics",
+        "data analyst",
+        "google analytics"
+      ]
+    },
+    {
+      "name": "Statistics",
+      "aliases": [
+        "stats",
+        "statistical modelling"
+      ]
+    },
+    {
+      "name": "Time-Series Forecasting",
+      "aliases": [
+        "forecasting",
+        "time series",
+        "arima",
+        "prophet",
+        "demand forecasting",
+        "time-series"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "aliases": [
+        "ml",
+        "scikit-learn"
+      ]
+    },
+    {
+      "name": "Deep Learning",
+      "aliases": [
+        "dl",
+        "pytorch",
+        "tensorflow"
+      ]
+    },
+    {
+      "name": "NLP",
+      "aliases": [
+        "natural language processing"
+      ]
+    },
+    {
+      "name": "MLOps",
+      "aliases": []
+    },
+    {
+      "name": "Data Visualization",
+      "aliases": [
+        "dataviz",
+        "dashboards",
+        "data visualisation"
+      ]
+    },
+    {
+      "name": "Tableau",
+      "aliases": []
+    },
+    {
+      "name": "Power BI",
+      "aliases": [
+        "powerbi"
+      ]
+    },
+    {
+      "name": "Excel",
+      "aliases": [
+        "spreadsheets",
+        "excel modeling"
+      ]
+    },
+    {
+      "name": "Financial Modeling",
+      "aliases": [
+        "financial modelling"
+      ]
+    },
+    {
+      "name": "Budgeting",
+      "aliases": [
+        "fp&a"
+      ]
+    },
+    {
+      "name": "Docker",
+      "aliases": [
+        "containers"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "aliases": [
+        "k8s"
+      ]
+    },
+    {
+      "name": "CI/CD",
+      "aliases": [
+        "continuous integration",
+        "github actions"
+      ]
+    },
+    {
+      "name": "DevOps",
+      "aliases": []
+    },
+    {
+      "name": "AWS",
+      "aliases": [
+        "amazon web services"
+      ]
+    },
+    {
+      "name": "Azure",
+      "aliases": []
+    },
+    {
+      "name": "Cloud Infrastructure",
+      "aliases": [
+        "cloud"
+      ]
+    },
+    {
+      "name": "Terraform",
+      "aliases": [
+        "iac"
+      ]
+    },
+    {
+      "name": "Cybersecurity",
+      "aliases": [
+        "infosec",
+        "security"
+      ]
+    },
+    {
+      "name": "Testing",
+      "aliases": [
+        "qa",
+        "test automation"
+      ]
+    },
+    {
+      "name": "Mobile Development",
+      "aliases": [
+        "ios",
+        "android",
+        "react native"
+      ]
+    },
+    {
+      "name": "UX Design",
+      "aliases": [
+        "ux",
+        "ui design",
+        "figma"
+      ]
+    },
+    {
+      "name": "Product Management",
+      "aliases": [
+        "pm",
+        "product owner"
+      ]
+    },
+    {
+      "name": "Agile",
+      "aliases": [
+        "scrum",
+        "kanban",
+        "agile delivery"
+      ]
+    },
+    {
+      "name": "Project Management",
+      "aliases": [
+        "program management"
+      ]
+    },
+    {
+      "name": "Retail Domain",
+      "aliases": [
+        "retail",
+        "retail operations",
+        "merchandising",
+        "retail domain expertise"
+      ]
+    },
+    {
+      "name": "Supply Chain",
+      "aliases": [
+        "logistics"
+      ]
+    },
+    {
+      "name": "Inventory Planning",
+      "aliases": [
+        "inventory",
+        "replenishment",
+        "stock planning",
+        "inventory management"
+      ]
+    },
+    {
+      "name": "Customer Support",
+      "aliases": [
+        "customer service",
+        "helpdesk"
+      ]
+    },
+    {
+      "name": "Communication",
+      "aliases": [
+        "stakeholder management"
+      ]
+    },
+    {
+      "name": "E-commerce",
+      "aliases": [
+        "ecommerce",
+        "online retail"
+      ]
+    },
+    {
+      "name": "Pricing Analytics",
+      "aliases": [
+        "pricing",
+        "price optimisation"
+      ]
+    },
+    {
+      "name": "A/B Testing",
+      "aliases": [
+        "ab testing",
+        "a/b tests",
+        "split testing"
+      ]
+    },
+    {
+      "name": "User Research",
+      "aliases": [
+        "ux research",
+        "user interviews"
+      ]
+    },
+    {
+      "name": "Zendesk",
+      "aliases": []
+    },
+    {
+      "name": "Looker Studio",
+      "aliases": [
+        "looker",
+        "data studio"
+      ]
+    },
+    {
+      "name": "Campaign Management",
+      "aliases": [
+        "campaigns",
+        "email campaigns"
+      ]
+    },
+    {
+      "name": "Copywriting",
+      "aliases": [
+        "content writing"
+      ]
+    },
+    {
+      "name": "Recruitment",
+      "aliases": [
+        "hiring",
+        "talent acquisition"
+      ]
+    },
+    {
+      "name": "Onboarding",
+      "aliases": []
+    },
+    {
+      "name": "Team Management",
+      "aliases": [
+        "people management"
+      ]
+    },
+    {
+      "name": "Vendor Negotiation",
+      "aliases": [
+        "procurement"
+      ]
+    },
+    {
+      "name": "Jira",
+      "aliases": []
+    }
+  ],
+  "related": {
+    "Python": [
+      "Pandas",
+      "Statistics",
+      "Machine Learning",
+      "Airflow",
+      "Spark",
+      "Data Engineering",
+      "Time-Series Forecasting"
+    ],
+    "Pandas": [
+      "Python",
+      "Data Analysis"
+    ],
+    "Statistics": [
+      "Python",
+      "Data Analysis",
+      "Time-Series Forecasting",
+      "Machine Learning",
+      "A/B Testing"
+    ],
+    "Machine Learning": [
+      "Python",
+      "Statistics",
+      "Time-Series Forecasting",
+      "Deep Learning",
+      "NLP",
+      "MLOps"
+    ],
+    "JavaScript": [
+      "TypeScript",
+      "React",
+      "Vue",
+      "Frontend Development",
+      "Node.js",
+      "Data Visualization"
+    ],
+    "TypeScript": [
+      "JavaScript",
+      "React"
+    ],
+    "React": [
+      "JavaScript",
+      "TypeScript",
+      "Frontend Development",
+      "Next.js",
+      "Data Visualization",
+      "Mobile Development"
+    ],
+    "Frontend Development": [
+      "React",
+      "Vue",
+      "HTML/CSS",
+      "JavaScript",
+      "Data Visualization",
+      "UX Design"
+    ],
+    "Next.js": [
+      "React"
+    ],
+    "Vue": [
+      "JavaScript",
+      "Frontend Development"
+    ],
+    "HTML/CSS": [
+      "Frontend Development",
+      "Tailwind CSS"
+    ],
+    "Tailwind CSS": [
+      "HTML/CSS"
+    ],
+    "Data Visualization": [
+      "Frontend Development",
+      "Tableau",
+      "Power BI",
+      "React",
+      "JavaScript",
+      "Looker Studio"
+    ],
+    "Node.js": [
+      "JavaScript",
+      "REST APIs"
+    ],
+    "REST APIs": [
+      "Node.js",
+      "GraphQL"
+    ],
+    "GraphQL": [
+      "REST APIs"
+    ],
+    "Java": [
+      "Spring Boot",
+      "Kotlin",
+      "Go",
+      "C#"
+    ],
+    "Spring Boot": [
+      "Java"
+    ],
+    "Kotlin": [
+      "Java",
+      "Mobile Development"
+    ],
+    "Mobile Development": [
+      "Kotlin",
+      "React"
+    ],
+    "Go": [
+      "Java",
+      "Rust"
+    ],
+    "Rust": [
+      "Go"
+    ],
+    "C#": [
+      "Java"
+    ],
+    "SQL": [
+      "Data Modeling",
+      "Data Engineering",
+      "Data Analysis",
+      "Data Warehousing",
+      "Looker Studio"
+    ],
+    "Data Modeling": [
+      "SQL",
+      "Data Warehousing"
+    ],
+    "Data Engineering": [
+      "SQL",
+      "ETL",
+      "Spark",
+      "Kafka",
+      "Python",
+      "Airflow"
+    ],
+    "Data Analysis": [
+      "SQL",
+      "Pandas",
+      "Statistics",
+      "Excel",
+      "Pricing Analytics",
+      "A/B Testing"
+    ],
+    "Data Warehousing": [
+      "Data Modeling",
+      "SQL",
+      "ETL"
+    ],
+    "ETL": [
+      "Data Warehousing",
+      "Data Engineering",
+      "Airflow"
+    ],
+    "Airflow": [
+      "ETL",
+      "Python",
+      "Data Engineering"
+    ],
+    "Spark": [
+      "Data Engineering",
+      "Python"
+    ],
+    "Kafka": [
+      "Data Engineering"
+    ],
+    "Time-Series Forecasting": [
+      "Statistics",
+      "Python",
+      "Machine Learning"
+    ],
+    "Deep Learning": [
+      "Machine Learning"
+    ],
+    "NLP": [
+      "Machine Learning"
+    ],
+    "MLOps": [
+      "Machine Learning",
+      "Docker",
+      "CI/CD"
+    ],
+    "Docker": [
+      "MLOps",
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "CI/CD": [
+      "MLOps",
+      "Docker",
+      "DevOps",
+      "Testing"
+    ],
+    "Tableau": [
+      "Data Visualization"
+    ],
+    "Power BI": [
+      "Data Visualization"
+    ],
+    "Excel": [
+      "Financial Modeling",
+      "Data Analysis"
+    ],
+    "Financial Modeling": [
+      "Excel",
+      "Budgeting"
+    ],
+    "Budgeting": [
+      "Financial Modeling"
+    ],
+    "Kubernetes": [
+      "Docker",
+      "Cloud Infrastructure"
+    ],
+    "Cloud Infrastructure": [
+      "Kubernetes",
+      "DevOps",
+      "AWS",
+      "Azure",
+      "Terraform",
+      "Cybersecurity"
+    ],
+    "DevOps": [
+      "CI/CD",
+      "Cloud Infrastructure"
+    ],
+    "AWS": [
+      "Cloud Infrastructure"
+    ],
+    "Azure": [
+      "Cloud Infrastructure"
+    ],
+    "Terraform": [
+      "Cloud Infrastructure"
+    ],
+    "Cybersecurity": [
+      "Cloud Infrastructure"
+    ],
+    "Testing": [
+      "CI/CD"
+    ],
+    "UX Design": [
+      "Frontend Development",
+      "User Research"
+    ],
+    "Product Management": [
+      "Agile",
+      "Retail Domain"
+    ],
+    "Agile": [
+      "Product Management",
+      "Project Management",
+      "Jira"
+    ],
+    "Retail Domain": [
+      "Product Management",
+      "Supply Chain",
+      "Inventory Planning",
+      "E-commerce",
+      "Pricing Analytics"
+    ],
+    "Project Management": [
+      "Agile",
+      "Team Management"
+    ],
+    "Supply Chain": [
+      "Retail Domain",
+      "Inventory Planning",
+      "Vendor Negotiation"
+    ],
+    "Inventory Planning": [
+      "Retail Domain",
+      "Supply Chain"
+    ],
+    "E-commerce": [
+      "Retail Domain"
+    ],
+    "Customer Support": [
+      "Communication",
+      "Zendesk"
+    ],
+    "Communication": [
+      "Customer Support"
+    ],
+    "Pricing Analytics": [
+      "Retail Domain",
+      "Data Analysis"
+    ],
+    "A/B Testing": [
+      "Data Analysis",
+      "Statistics",
+      "Campaign Management"
+    ],
+    "User Research": [
+      "UX Design"
+    ],
+    "Zendesk": [
+      "Customer Support"
+    ],
+    "Looker Studio": [
+      "Data Visualization",
+      "SQL"
+    ],
+    "Campaign Management": [
+      "Copywriting",
+      "A/B Testing"
+    ],
+    "Copywriting": [
+      "Campaign Management"
+    ],
+    "Recruitment": [
+      "Onboarding"
+    ],
+    "Onboarding": [
+      "Recruitment"
+    ],
+    "Team Management": [
+      "Project Management"
+    ],
+    "Vendor Negotiation": [
+      "Supply Chain"
+    ],
+    "Jira": [
+      "Agile"
+    ]
+  }
+}

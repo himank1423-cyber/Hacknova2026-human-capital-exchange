@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "e001",
+    "name": "Employee A",
+    "title": "Finance Analyst",
+    "team": "Finance",
+    "availability": {
+      "freePct": 40,
+      "freeFrom": "2026-12-21"
+    },
+    "cv": "Finance Analyst, Finance. 4 years at Nimbus Retail. Work history: Built the monthly cash-flow forecast in Python using ARIMA and Prophet; replaced a manual Excel process. Automated vendor payment reconciliation with pandas scripts. Certifications: CA Inter.",
+    "github": "https://github.com/nimbus-demo/employee-a",
+    "linkedin": "https://www.linkedin.com/in/employee-a-demo",
+    "skills": [
+      {
+        "skill": "Python",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Built the monthly cash-flow forecast in Python using ARIMA and Prophet; replaced a manual Excel process."
+          }
+        ]
+      },
+      {
+        "skill": "Time-Series Forecasting",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Built the monthly cash-flow forecast in Python using ARIMA and Prophet; replaced a manual Excel process."
+          }
+        ]
+      },
+      {
+        "skill": "Excel",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Built the monthly cash-flow forecast in Python using ARIMA and Prophet; replaced a manual Excel process."
+          },
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Excel"
+          }
+        ]
+      },
+      {
+        "skill": "Pandas",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Automated vendor payment reconciliation with pandas scripts."
+          }
+        ]
+      },
+      {
+        "skill": "Financial Modeling",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Financial modelling"
+          }
+        ]
+      },
+      {
+        "skill": "Budgeting",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Budgeting"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e002",
+    "name": "Employee B",
+    "title": "Backend Engineer",
+    "team": "Engineering",
+    "availability": {
+      "freePct": 20,
+      "freeFrom": "2026-12-21"
+    },
+    "cv": "Backend Engineer, Engineering. 3 years at Nimbus Retail. Work history: Built the order ingestion service handling 2 million events per day with Kafka. Set up nightly ETL jobs from the POS database into the warehouse using Airflow.",
+    "github": "https://github.com/nimbus-demo/employee-b",
+    "linkedin": "https://www.linkedin.com/in/employee-b-demo",
+    "skills": [
+      {
+        "skill": "Kafka",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Built the order ingestion service handling 2 million events per day with Kafka."
+          }
+        ]
+      },
+      {
+        "skill": "ETL",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Set up nightly ETL jobs from the POS database into the warehouse using Airflow."
+          }
+        ]
+      },
+      {
+        "skill": "Airflow",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Set up nightly ETL jobs from the POS database into the warehouse using Airflow."
+          }
+        ]
+      },
+      {
+        "skill": "Java",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Java"
+          }
+        ]
+      },
+      {
+        "skill": "Spring Boot",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Spring Boot"
+          }
+        ]
+      },
+      {
+        "skill": "SQL",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: PostgreSQL"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e003",
+    "name": "Employee C",
+    "title": "Customer Support Executive",
+    "team": "Support",
+    "availability": {
+      "freePct": 60,
+      "freeFrom": "2026-12-21"
+    },
+    "cv": "Customer Support Executive, Support. 2 years at Nimbus Retail. Work history: Redesigned the help-centre pages in Figma; ticket volume for returns dropped after launch. Built a small React app for the support team to look up order status. Certifications: Google UX Design Certificate.",
+    "github": "https://github.com/nimbus-demo/employee-c",
+    "linkedin": "https://www.linkedin.com/in/employee-c-demo",
+    "skills": [
+      {
+        "skill": "UX Design",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Redesigned the help-centre pages in Figma; ticket volume for returns dropped after launch."
+          },
+          {
+            "type": "certificate",
+            "detail": "Certification: Google UX Design Certificate"
+          }
+        ]
+      },
+      {
+        "skill": "React",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Built a small React app for the support team to look up order status."
+          }
+        ]
+      },
+      {
+        "skill": "Communication",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Communication"
+          }
+        ]
+      },
+      {
+        "skill": "Zendesk",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Zendesk"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e004",
+    "name": "Employee D",
+    "title": "Store Operations Manager",
+    "team": "Operations",
+    "availability": {
+      "freePct": 30,
+      "freeFrom": "2026-12-21"
+    },
+    "cv": "Store Operations Manager, Operations. 8 years at Nimbus Retail. Work history: Led the festive-season stock planning for 12 stores for five years. Ran the pilot for shelf-level replenishment rules.",
+    "github": "https://github.com/nimbus-demo/employee-d",
+    "linkedin": "https://www.linkedin.com/in/employee-d-demo",
+    "skills": [
+      {
+        "skill": "Inventory Planning",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Led the festive-season stock planning for 12 stores for five years."
+          },
+          {
+            "type": "project",
+            "detail": "Ran the pilot for shelf-level replenishment rules."
+          },
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Inventory management"
+          }
+        ]
+      },
+      {
+        "skill": "Vendor Negotiation",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Vendor negotiation"
+          }
+        ]
+      },
+      {
+        "skill": "Team Management",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Team management"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e005",
+    "name": "Employee E",
+    "title": "Frontend Developer",
+    "team": "Engineering",
+    "availability": {
+      "freePct": 0,
+      "freeFrom": "2027-02-01"
+    },
+    "cv": "Frontend Developer, Engineering. 1 years at Nimbus Retail. Work history: Built the customer-facing store locator and loyalty pages.",
+    "github": "https://github.com/nimbus-demo/employee-e",
+    "linkedin": "https://www.linkedin.com/in/employee-e-demo",
+    "skills": [
+      {
+        "skill": "React",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: ReactJS"
+          }
+        ]
+      },
+      {
+        "skill": "TypeScript",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: TypeScript"
+          }
+        ]
+      },
+      {
+        "skill": "Tailwind CSS",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Tailwind"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e006",
+    "name": "Employee F",
+    "title": "Marketing Executive",
+    "team": "Marketing",
+    "availability": {
+      "freePct": 50,
+      "freeFrom": "2026-12-21"
+    },
+    "cv": "Marketing Executive, Marketing. 2 years at Nimbus Retail. Work history: Built campaign performance dashboards in Looker Studio and wrote the SQL behind them. Ran A/B tests on email subject lines and reported the results. Certifications: Google Analytics.",
+    "github": "https://github.com/nimbus-demo/employee-f",
+    "linkedin": "https://www.linkedin.com/in/employee-f-demo",
+    "skills": [
+      {
+        "skill": "SQL",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Built campaign performance dashboards in Looker Studio and wrote the SQL behind them."
+          }
+        ]
+      },
+      {
+        "skill": "Data Visualization",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Built campaign performance dashboards in Looker Studio and wrote the SQL behind them."
+          }
+        ]
+      },
+      {
+        "skill": "Looker Studio",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Built campaign performance dashboards in Looker Studio and wrote the SQL behind them."
+          }
+        ]
+      },
+      {
+        "skill": "A/B Testing",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Ran A/B tests on email subject lines and reported the results."
+          }
+        ]
+      },
+      {
+        "skill": "Data Analysis",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "certificate",
+            "detail": "Certification: Google Analytics"
+          }
+        ]
+      },
+      {
+        "skill": "Campaign Management",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Campaign management"
+          }
+        ]
+      },
+      {
+        "skill": "Copywriting",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Copywriting"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e007",
+    "name": "Employee G",
+    "title": "Data Analyst",
+    "team": "Analytics",
+    "availability": {
+      "freePct": 10,
+      "freeFrom": "2026-12-21"
+    },
+    "cv": "Data Analyst, Analytics. 5 years at Nimbus Retail. Work history: Owns the weekly sales reporting pack. Built a store-clustering model with scikit-learn.",
+    "github": "https://github.com/nimbus-demo/employee-g",
+    "linkedin": "https://www.linkedin.com/in/employee-g-demo",
+    "skills": [
+      {
+        "skill": "Machine Learning",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Built a store-clustering model with scikit-learn."
+          }
+        ]
+      },
+      {
+        "skill": "SQL",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: SQL"
+          }
+        ]
+      },
+      {
+        "skill": "Power BI",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Power BI"
+          }
+        ]
+      },
+      {
+        "skill": "Python",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Python"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e008",
+    "name": "Employee H",
+    "title": "HR Executive",
+    "team": "HR",
+    "availability": {
+      "freePct": 70,
+      "freeFrom": "2026-12-21"
+    },
+    "cv": "HR Executive, HR. 3 years at Nimbus Retail. Work history: Organised the internal hackathon and managed its project tracking in Jira. Wrote the onboarding handbook. Certifications: Certified Scrum Master.",
+    "github": "https://github.com/nimbus-demo/employee-h",
+    "linkedin": "https://www.linkedin.com/in/employee-h-demo",
+    "skills": [
+      {
+        "skill": "Jira",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Organised the internal hackathon and managed its project tracking in Jira."
+          }
+        ]
+      },
+      {
+        "skill": "Onboarding",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Wrote the onboarding handbook."
+          },
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Onboarding"
+          }
+        ]
+      },
+      {
+        "skill": "Agile",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "certificate",
+            "detail": "Certification: Certified Scrum Master"
+          }
+        ]
+      },
+      {
+        "skill": "Recruitment",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported: Recruitment"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e009",
+    "name": "Arjun Mehta",
+    "title": "Senior Data Engineer",
+    "team": "Data Platform",
+    "availability": {
+      "freePct": 60,
+      "freeFrom": "2026-12-15"
+    },
+    "cv": "Arjun Mehta is a Senior Data Engineer in the Data Platform team at Nimbus Retail with 3 years of experience. Strongest areas: Data Engineering, SQL, Airflow, Python. Has contributed to cross-team initiatives and enjoys mentoring colleagues. (Synthetic profile for demo purposes.)",
+    "github": "https://github.com/nimbus-demo/arjun-mehta",
+    "linkedin": "https://www.linkedin.com/in/arjun-mehta-demo",
+    "skills": [
+      {
+        "skill": "Data Engineering",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Data Engineering delivery"
+          },
+          {
+            "type": "project",
+            "detail": "Applied Data Engineering on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "SQL",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong SQL delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Airflow",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied Airflow on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Python",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Python delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Spark",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "certificate",
+            "detail": "Completed a Spark certification / course"
+          }
+        ]
+      },
+      {
+        "skill": "ETL",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied ETL on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Kafka",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e010",
+    "name": "Marcus Okoye",
+    "title": "Data Scientist",
+    "team": "Analytics",
+    "availability": {
+      "freePct": 25,
+      "freeFrom": "2027-01-05"
+    },
+    "cv": "Marcus Okoye is a Data Scientist in the Analytics team at Nimbus Retail with 6 years of experience. Strongest areas: Machine Learning, Python, Statistics. Has contributed to cross-team initiatives and enjoys mentoring colleagues. (Synthetic profile for demo purposes.)",
+    "github": "https://github.com/nimbus-demo/marcus-okoye",
+    "linkedin": "https://www.linkedin.com/in/marcus-okoye-demo",
+    "skills": [
+      {
+        "skill": "Machine Learning",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Machine Learning delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Python",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Python delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Statistics",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Statistics delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Time-Series Forecasting",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported"
+          },
+          {
+            "type": "certificate",
+            "detail": "Completed a Time-Series Forecasting certification / course"
+          }
+        ]
+      },
+      {
+        "skill": "Deep Learning",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied Deep Learning on a Nimbus Retail project"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e011",
+    "name": "Sofia Alvarez",
+    "title": "Frontend Developer",
+    "team": "Web",
+    "availability": {
+      "freePct": 5,
+      "freeFrom": "2027-01-25"
+    },
+    "cv": "Sofia Alvarez is a Frontend Developer in the Web team at Nimbus Retail with 9 years of experience. Strongest areas: React, TypeScript, Frontend Development, HTML/CSS. Has contributed to cross-team initiatives and enjoys mentoring colleagues. (Synthetic profile for demo purposes.)",
+    "github": "https://github.com/nimbus-demo/sofia-alvarez",
+    "linkedin": "https://www.linkedin.com/in/sofia-alvarez-demo",
+    "skills": [
+      {
+        "skill": "React",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong React delivery"
+          },
+          {
+            "type": "project",
+            "detail": "Applied React on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "TypeScript",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong TypeScript delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Frontend Development",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Frontend Development delivery"
+          }
+        ]
+      },
+      {
+        "skill": "HTML/CSS",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong HTML/CSS delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Data Visualization",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied Data Visualization on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Tailwind CSS",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied Tailwind CSS on a Nimbus Retail project"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e012",
+    "name": "Hannah Berg",
+    "title": "Retail Operations Manager",
+    "team": "Store Operations",
+    "availability": {
+      "freePct": 35,
+      "freeFrom": "2026-12-18"
+    },
+    "cv": "Hannah Berg is a Retail Operations Manager in the Store Operations team at Nimbus Retail with 3 years of experience. Strongest areas: Retail Domain, Inventory Planning, Supply Chain, Communication. Has contributed to cross-team initiatives and enjoys mentoring colleagues. (Synthetic profile for demo purposes.)",
+    "github": "https://github.com/nimbus-demo/hannah-berg",
+    "linkedin": "https://www.linkedin.com/in/hannah-berg-demo",
+    "skills": [
+      {
+        "skill": "Retail Domain",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Retail Domain delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Inventory Planning",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Inventory Planning delivery"
+          },
+          {
+            "type": "project",
+            "detail": "Applied Inventory Planning on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Supply Chain",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Supply Chain delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Agile",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported"
+          }
+        ]
+      },
+      {
+        "skill": "Communication",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Communication delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Pricing Analytics",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied Pricing Analytics on a Nimbus Retail project"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e013",
+    "name": "Kwame Mensah",
+    "title": "Backend Engineer",
+    "team": "Platform",
+    "availability": {
+      "freePct": 0,
+      "freeFrom": "2027-02-01"
+    },
+    "cv": "Kwame Mensah is a Backend Engineer in the Platform team at Nimbus Retail with 6 years of experience. Strongest areas: Node.js, TypeScript, REST APIs, SQL. Has contributed to cross-team initiatives and enjoys mentoring colleagues. (Synthetic profile for demo purposes.)",
+    "github": "https://github.com/nimbus-demo/kwame-mensah",
+    "linkedin": "https://www.linkedin.com/in/kwame-mensah-demo",
+    "skills": [
+      {
+        "skill": "Node.js",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Node.js delivery"
+          }
+        ]
+      },
+      {
+        "skill": "TypeScript",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong TypeScript delivery"
+          }
+        ]
+      },
+      {
+        "skill": "REST APIs",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied REST APIs on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "SQL",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied SQL on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Docker",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "certificate",
+            "detail": "Completed a Docker certification / course"
+          }
+        ]
+      },
+      {
+        "skill": "AWS",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "certificate",
+            "detail": "Completed a AWS certification / course"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e014",
+    "name": "Yuki Tanaka",
+    "title": "DevOps Engineer",
+    "team": "Platform",
+    "availability": {
+      "freePct": 45,
+      "freeFrom": "2026-12-16"
+    },
+    "cv": "Yuki Tanaka is a DevOps Engineer in the Platform team at Nimbus Retail with 9 years of experience. Strongest areas: DevOps, Kubernetes, CI/CD, Terraform. Has contributed to cross-team initiatives and enjoys mentoring colleagues. (Synthetic profile for demo purposes.)",
+    "github": "https://github.com/nimbus-demo/yuki-tanaka",
+    "linkedin": "https://www.linkedin.com/in/yuki-tanaka-demo",
+    "skills": [
+      {
+        "skill": "DevOps",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong DevOps delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Kubernetes",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "certificate",
+            "detail": "Completed a Kubernetes certification / course"
+          }
+        ]
+      },
+      {
+        "skill": "CI/CD",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong CI/CD delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Terraform",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied Terraform on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "AWS",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "certificate",
+            "detail": "Completed a AWS certification / course"
+          }
+        ]
+      },
+      {
+        "skill": "Python",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied Python on a Nimbus Retail project"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e015",
+    "name": "Rahul Verma",
+    "title": "Business Intelligence Analyst",
+    "team": "Analytics",
+    "availability": {
+      "freePct": 30,
+      "freeFrom": "2026-12-22"
+    },
+    "cv": "Rahul Verma is a Business Intelligence Analyst in the Analytics team at Nimbus Retail with 3 years of experience. Strongest areas: Power BI, Tableau, SQL, Data Analysis. Has contributed to cross-team initiatives and enjoys mentoring colleagues. (Synthetic profile for demo purposes.)",
+    "github": "https://github.com/nimbus-demo/rahul-verma",
+    "linkedin": "https://www.linkedin.com/in/rahul-verma-demo",
+    "skills": [
+      {
+        "skill": "Power BI",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Power BI delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Tableau",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "certificate",
+            "detail": "Completed a Tableau certification / course"
+          }
+        ]
+      },
+      {
+        "skill": "SQL",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong SQL delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Data Analysis",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Data Analysis delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Data Visualization",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Data Visualization delivery"
+          },
+          {
+            "type": "project",
+            "detail": "Applied Data Visualization on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Python",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e016",
+    "name": "Chloe Dubois",
+    "title": "Product Manager",
+    "team": "Product",
+    "availability": {
+      "freePct": 15,
+      "freeFrom": "2027-01-11"
+    },
+    "cv": "Chloe Dubois is a Product Manager in the Product team at Nimbus Retail with 6 years of experience. Strongest areas: Product Management, Agile, Retail Domain, E-commerce. Has contributed to cross-team initiatives and enjoys mentoring colleagues. (Synthetic profile for demo purposes.)",
+    "github": "https://github.com/nimbus-demo/chloe-dubois",
+    "linkedin": "https://www.linkedin.com/in/chloe-dubois-demo",
+    "skills": [
+      {
+        "skill": "Product Management",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Product Management delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Agile",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Agile delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Retail Domain",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Retail Domain delivery"
+          }
+        ]
+      },
+      {
+        "skill": "E-commerce",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied E-commerce on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Communication",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Communication delivery"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e017",
+    "name": "Daniel Kim",
+    "title": "Full-Stack Developer",
+    "team": "Web",
+    "availability": {
+      "freePct": 0,
+      "freeFrom": "2027-03-01"
+    },
+    "cv": "Daniel Kim is a Full-Stack Developer in the Web team at Nimbus Retail with 9 years of experience. Strongest areas: React, Next.js, Node.js, TypeScript. Has contributed to cross-team initiatives and enjoys mentoring colleagues. (Synthetic profile for demo purposes.)",
+    "github": "https://github.com/nimbus-demo/daniel-kim",
+    "linkedin": "https://www.linkedin.com/in/daniel-kim-demo",
+    "skills": [
+      {
+        "skill": "React",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong React delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Next.js",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied Next.js on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Node.js",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied Node.js on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "TypeScript",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong TypeScript delivery"
+          }
+        ]
+      },
+      {
+        "skill": "SQL",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported"
+          }
+        ]
+      },
+      {
+        "skill": "Frontend Development",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Frontend Development delivery"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e018",
+    "name": "Nadia Rahman",
+    "title": "Machine Learning Engineer",
+    "team": "AI",
+    "availability": {
+      "freePct": 20,
+      "freeFrom": "2027-01-10"
+    },
+    "cv": "Nadia Rahman is a Machine Learning Engineer in the AI team at Nimbus Retail with 3 years of experience. Strongest areas: Machine Learning, Python, MLOps, Deep Learning. Has contributed to cross-team initiatives and enjoys mentoring colleagues. (Synthetic profile for demo purposes.)",
+    "github": "https://github.com/nimbus-demo/nadia-rahman",
+    "linkedin": "https://www.linkedin.com/in/nadia-rahman-demo",
+    "skills": [
+      {
+        "skill": "Machine Learning",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Machine Learning delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Python",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Python delivery"
+          }
+        ]
+      },
+      {
+        "skill": "MLOps",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied MLOps on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Deep Learning",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "certificate",
+            "detail": "Completed a Deep Learning certification / course"
+          }
+        ]
+      },
+      {
+        "skill": "NLP",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied NLP on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Time-Series Forecasting",
+        "level": 3,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied Time-Series Forecasting on a Nimbus Retail project"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e019",
+    "name": "Aisha Khan",
+    "title": "Supply Chain Analyst",
+    "team": "Supply Chain",
+    "availability": {
+      "freePct": 40,
+      "freeFrom": "2026-12-17"
+    },
+    "cv": "Aisha Khan is a Supply Chain Analyst in the Supply Chain team at Nimbus Retail with 6 years of experience. Strongest areas: Supply Chain, Inventory Planning, Data Analysis, SQL. Has contributed to cross-team initiatives and enjoys mentoring colleagues. (Synthetic profile for demo purposes.)",
+    "github": "https://github.com/nimbus-demo/aisha-khan",
+    "linkedin": "https://www.linkedin.com/in/aisha-khan-demo",
+    "skills": [
+      {
+        "skill": "Supply Chain",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Supply Chain delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Inventory Planning",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied Inventory Planning on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Data Analysis",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Data Analysis delivery"
+          }
+        ]
+      },
+      {
+        "skill": "SQL",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied SQL on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Excel",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Excel delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Time-Series Forecasting",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported"
+          }
+        ]
+      },
+      {
+        "skill": "Retail Domain",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Retail Domain delivery"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e020",
+    "name": "Samuel Osei",
+    "title": "Data Analyst",
+    "team": "Merchandising",
+    "availability": {
+      "freePct": 35,
+      "freeFrom": "2026-12-19"
+    },
+    "cv": "Samuel Osei is a Data Analyst in the Merchandising team at Nimbus Retail with 9 years of experience. Strongest areas: Data Analysis, SQL, Pricing Analytics, Retail Domain. Has contributed to cross-team initiatives and enjoys mentoring colleagues. (Synthetic profile for demo purposes.)",
+    "github": "https://github.com/nimbus-demo/samuel-osei",
+    "linkedin": "https://www.linkedin.com/in/samuel-osei-demo",
+    "skills": [
+      {
+        "skill": "Data Analysis",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Data Analysis delivery"
+          }
+        ]
+      },
+      {
+        "skill": "SQL",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong SQL delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Pricing Analytics",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "project",
+            "detail": "Applied Pricing Analytics on a Nimbus Retail project"
+          }
+        ]
+      },
+      {
+        "skill": "Retail Domain",
+        "level": 4,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Retail Domain delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Excel",
+        "level": 5,
+        "evidence": [
+          {
+            "type": "manager_review",
+            "detail": "Manager review (FY26): consistently strong Excel delivery"
+          }
+        ]
+      },
+      {
+        "skill": "Python",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported"
+          }
+        ]
+      },
+      {
+        "skill": "Data Engineering",
+        "level": 2,
+        "evidence": [
+          {
+            "type": "self_report",
+            "detail": "Self-reported"
+          }
+        ]
+      }
+    ]
+  }
+]
