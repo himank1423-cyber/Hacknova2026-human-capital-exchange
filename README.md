@@ -19,6 +19,9 @@ project history / certifications / self-reported lists** (taxonomy + alias match
    Paste a new brief (e.g. "Kubernetes, Rust and GraphQL") on Lead to show an external-hire result.
 4. **Employee** -> pick Employee A / Employee C, see evidence, paste a work summary to extract skills, add `reactjs` (normalised to React, tagged self-reported), click "I'm interested".
 
+## Internal opportunities
+From the Lead workspace, enter a title and project description, then select **Publish opportunity**. The app extracts role skills and saves the requirement in `data/state.json`. Employees can open the Employee workspace, review every role, and apply; HR sees the application count and can open the project matches.
+
 ## How it works
 - `lib/core.ts` - scoring: evidence-weighted coverage (manager 1.0 / project 0.9 / cert 0.7 / self 0.4) x level ratio,
   +35% partial credit via taxonomy related-skills, x availability factor. Only skills, evidence and availability are used - no protected attributes.
