@@ -14,7 +14,7 @@ export default function EmployeePage(){
  if(!e||!tax)return <p>Loading...</p>;
  const fromText=async()=>{const found=extractSkills(txt,tax).filter(k=>!e.skills.some(s=>s.skill===k));if(!found.length)return setMsg('No new skills found in that text.');
   await save([...e.skills,...found.map(k=>({skill:k,level:2,evidence:[{type:'self_report' as const,detail:'Extracted from my description: "'+txt.slice(0,90)+(txt.length>90?'...':'')+'"'}]}))]);setTxt('');setMsg(`Extracted ${found.length} skill(s): ${found.join(', ')} (self-reported, level 2 - edit as needed)`)};
- const matches=projects.flatMap(p=>p.roles.map(r=>({p,r,c:rankRole([e],r,tax,p.startDate)[0]}))).filter(m=>m.c&&m.c.score>=15).sort((a,b)=>b.c.score-a.c.score);
+ const matches=projects.flatMap(p=>p.roles.map(r=>({p,r,c:rankRole([e],r,tax,p.startDate)[0]}))).sort((a,b)=>(b.c?.score??0)-(a.c?.score??0));
  return <div className="space-y-5">
   <div className="flex flex-wrap items-center gap-3"><h1 className="text-xl font-bold">My profile</h1><select value={id} onChange={ev=>setId(ev.target.value)} className="rounded-lg border px-2 py-1 text-sm">{emps.map(x=><option key={x.id} value={x.id}>{x.name} - {x.title}</option>)}</select><span className="text-xs text-slate-400">(demo: no login - pick who you are)</span></div>
   <Card><div className="text-lg font-semibold">{e.name}</div><div className="text-sm text-slate-500">{e.title} Â· {e.team} Â· {e.availability.freePct}% free from {e.availability.freeFrom}</div>
@@ -30,9 +30,9 @@ export default function EmployeePage(){
     <select value={nl} onChange={ev=>setNl(+ev.target.value)} className="rounded-lg border px-2 py-1.5 text-sm">{[1,2,3,4,5].map(n=><option key={n} value={n}>Level {n}</option>)}</select>
     <Btn onClick={add}>Add (self-reported)</Btn><span className="text-xs text-slate-500">{msg}</span></div>
    <div className="mt-3 flex gap-2"><textarea value={txt} onChange={ev=>setTxt(ev.target.value)} rows={2} placeholder="Or describe your work in plain language and we'll extract skills (e.g. 'I built a dashboard in Power BI on top of Snowflake')" className="flex-1 rounded-lg border px-2 py-1.5 text-sm"/><Btn disabled={!txt.trim()} onClick={fromText}>Extract skills</Btn></div></Card>
-  <Card><h2 className="mb-2 font-semibold">Projects that match me</h2>
+  <Card><div className="mb-3"><h2 className="font-semibold">Internal opportunities</h2><p className="mt-1 text-sm text-slate-500">Review project requirements and apply for a role. Your interest is shared with HR.</p></div>
    {matches.length===0&&<p className="text-sm text-slate-500">No matches yet - run a project from the Lead page.</p>}
    <div className="space-y-2">{matches.map(({p,r,c})=>{const done=p.interests.some(i=>i.roleId===r.id&&i.employeeId===e.id);
-    return <div key={p.id+r.id} className="flex flex-wrap items-center gap-3 rounded-lg border p-3 text-sm"><div><b>{p.name}</b> - {r.title}<div className="text-xs text-slate-500">Match score {c.score} Â· {c.matched.map(m=>m.skill).join(', ')||'related skills'}{c.missing.length?` Â· to grow: ${c.missing.map(m=>m.skill).join(', ')}`:''}</div></div>
-     <Btn className={`ml-auto ${done?'bg-emerald-600 text-white':'bg-indigo-600 text-white hover:bg-indigo-700'}`} disabled={done} onClick={async()=>{await api('/api/state',{action:'interest',projectId:p.id,roleId:r.id,employeeId:e.id});loadS()}}>{done?'âœ“ Interest sent':"I'm interested"}</Btn></div>})}</div></Card></div>}
+    return <div key={p.id+r.id} className="flex flex-wrap items-center gap-3 rounded-lg border p-3 text-sm"><div><b>{p.name}</b> - {r.title}<div className="text-xs text-slate-500">{c?<>Match score {c.score} | {c.matched.map(m=>m.skill).join(', ')||'related skills'}{c.missing.length>0&&<span> · to grow: {c.missing.map(m=>m.skill).join(', ')}</span>}</>:<>Skills requested: {r.skills.map(s=>s.skill).join(', ')}</>}</div></div>
+     <Btn className={`ml-auto ${done?'bg-emerald-600 text-white':'bg-indigo-600 text-white hover:bg-indigo-700'}`} disabled={done} onClick={async()=>{await api('/api/state',{action:'interest',projectId:p.id,roleId:r.id,employeeId:e.id});loadS()}}>{done?'Applied':'Apply for this role'}</Btn></div>})}</div></Card></div>}
 
