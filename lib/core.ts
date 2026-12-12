@@ -4,7 +4,7 @@ export interface Skill{skill:string;level:number;evidence:Evidence[]}
 export interface Employee{id:string;name:string;title:string;team:string;availability:{freePct:number;freeFrom:string};cv:string;github:string;linkedin:string;skills:Skill[]}
 export interface Req{skill:string;level:number}
 export interface Role{id:string;title:string;skills:Req[]}
-export interface Project{id:string;name:string;description:string;roles:Role[];startDate:string;approvals:Record<string,string>;interests:{roleId:string;employeeId:string}[]}
+export interface Project{id:string;name:string;description:string;roles:Role[];startDate:string;approvals:Record<string,string>;interests:{roleId:string;employeeId:string}[];isOpportunity?:boolean}
 export interface Taxonomy{skills:{name:string;aliases:string[]}[];related:Record<string,string[]>}
 export interface Candidate{employeeId:string;name:string;title:string;score:number;coverage:number;readiness:number;availability:{freePct:number;freeFrom:string};reasons:string[];missing:{skill:string;have?:number;need:number}[];matched:{skill:string;level:number;type:EType;detail:string}[];hiddenTalent:boolean}
 export type GapStatus='ready'|'train'|'move'|'hire';
