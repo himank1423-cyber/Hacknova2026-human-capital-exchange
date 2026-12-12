@@ -9,9 +9,9 @@ export const Legend=()=><div className="flex flex-wrap gap-2 text-xs text-slate-
 export const Card=({children,className=''}:{children:React.ReactNode;className?:string})=><div className={`rounded-xl border border-slate-200 bg-white p-4 shadow-sm ${className}`}>{children}</div>;
 export const Metric=({label,value,sub,tone='slate'}:{label:string;value:string|number;sub?:string;tone?:string})=><Card><div className="text-xs uppercase tracking-wide text-slate-500">{label}</div><div className={`mt-1 text-3xl font-bold text-${tone}-600`}>{value}</div>{sub&&<div className="mt-1 text-xs text-slate-500">{sub}</div>}</Card>;
 export const Btn=({className='',...p}:React.ButtonHTMLAttributes<HTMLButtonElement>)=><button {...p} className={`rounded-lg px-3 py-1.5 text-sm font-medium transition disabled:opacity-50 ${className||'bg-indigo-600 text-white hover:bg-indigo-700'}`}/>;
-export function Nav(){const p=usePathname();const L=[['/','1. Lead'],['/gaps','2. Gap summary'],['/employee','3. Employee']];
- return <header className="border-b bg-white"><div className="mx-auto flex max-w-6xl items-center gap-6 px-4 py-3"><div className="font-bold text-indigo-700">Human Capital Exchange <span className="font-normal text-slate-400">Â· Nimbus Retail</span></div>
- <nav className="flex gap-1">{L.map(([h,t])=><Link key={h} href={h} className={`rounded-md px-3 py-1.5 text-sm ${p===h?'bg-indigo-50 font-semibold text-indigo-700':'text-slate-600 hover:bg-slate-100'}`}>{t}</Link>)}</nav>
- <span className="ml-auto text-xs text-slate-400">System recommends - humans decide</span></div></header>}
+export function Nav(){const p=usePathname();const L=[['/','Project staffing'],['/gaps','Skills & gaps'],['/employee','Employee portal']];
+ return <header className="border-b bg-white"><div className="mx-auto flex max-w-6xl items-center gap-6 px-4 py-3"><div className="font-bold text-slate-800">Human Capital Exchange <span className="font-normal text-slate-400">| Nimbus Retail</span></div>
+ <nav className="flex gap-1">{L.map(([h,t])=><Link key={h} href={h} className={`rounded-md px-3 py-2 text-sm ${p===h?'bg-slate-100 font-semibold text-slate-800':'text-slate-600 hover:bg-slate-100'}`}>{t}</Link>)}</nav>
+ <span className="ml-auto text-xs text-slate-400">System recommendations · human decisions</span></div></header>}
 export const STATUS:Record<string,{label:string;cls:string}>={ready:{label:'Ready now',cls:'bg-emerald-100 text-emerald-800'},train:{label:'Train',cls:'bg-blue-100 text-blue-800'},move:{label:'Move / release',cls:'bg-amber-100 text-amber-800'},hire:{label:'External hire',cls:'bg-rose-100 text-rose-800'}};
 
